@@ -100,7 +100,7 @@ export function Footer({ compact = false }: { compact?: boolean }) {
                 4757037@google.com
               </Typography>
               <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-                +7 (901) 536 37 06 по будням с 9:00 до 18:00
+                +7 (495) 475 70 37 по будням с 9:00 до 18:00
               </Typography>
               <Typography variant="body2" sx={{ color: 'text.secondary' }}>
                 ИНН: 772793546441
