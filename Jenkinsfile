@@ -37,6 +37,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
+                // Verify deployment after the GitHub repository rename.
                 checkout scm
 
                 withCredentials([
