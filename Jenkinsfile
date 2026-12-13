@@ -12,7 +12,7 @@ pipeline {
         CONTAINER_NAME = 'quantum'
         NODE_IMAGE = 'node:latest'
         APP_PORT = '443'
-        HOST_PORT = '443'
+        HOST_PORT = '127.0.0.1:8443'
     }
 
     stages {
